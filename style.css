@@ -1,0 +1,35 @@
+#email {
+  background-color: black;
+}
+#name {
+  background-color: blue;
+}
+button {
+  background-color: aqua;
+}
+form {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: darkblue;
+}
+#form2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+#centre {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+#center2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.inp {
+  display: flex;
+  flex-direction: column;
+}
